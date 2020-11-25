@@ -12,12 +12,12 @@ In case something is unclear, please let us know so that we can make it clear. T
 - [IOTA streams gateway](https://github.com/iotaledger/streams) is setup and running
 - [IOTA streams decoder](https://github.com/iot2tangle/streams-decoder) is setup with our custom handler (see folder streamsDecoder) and running
 
-## Projet Setup
+## Project Setup
 This project contains tree folders
 - [robot](https://github.com/HackTheAlps/Ros2Tangle/wiki/Robot): robot data is taken and published to IOTA tangle
 - [streams decoder](https://github.com/HackTheAlps/Ros2Tangle/wiki/Streams-Decoder): gathers data of robot from IOTA tangle
 - [visu](https://github.com/HackTheAlps/Ros2Tangle/wiki/Visu): takes data from streams decoder and shows ROS data on simple html page
-- video: shows a short video of this demo
+- [video](https://github.com/HackTheAlps/Ros2Tangle/blob/main/img/HackTheAlps%20-%20Iot2Tangle.mp4): shows a short video of this project
 
 ## Important remarks
 Time differences between data generation and data consumption:
