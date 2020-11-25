@@ -14,9 +14,9 @@ In case something is unclear, please let us know so that we can make it clear. T
 
 ## Projet Setup
 This project contains tree folders
-- robot: robot data is taken and published to IOTA tangle
-- streams decoder: gathers data of robot from IOTA tangle
-- visu: takes data from streams decoder and shows ROS data on simple html page
+- [robot](https://github.com/HackTheAlps/Ros2Tangle/wiki/Robot): robot data is taken and published to IOTA tangle
+- [streams decoder](https://github.com/HackTheAlps/Ros2Tangle/wiki/Streams-Decoder): gathers data of robot from IOTA tangle
+- [visu](https://github.com/HackTheAlps/Ros2Tangle/wiki/Visu): takes data from streams decoder and shows ROS data on simple html page
 - video: shows a short video of this demo
 
 ## Important remarks
